@@ -11,7 +11,7 @@ dnf5 -y swap ffmpeg-free ffmpeg --allowerasing
 dnf5 -y install @multimedia --setopt="install_weak_deps=False" --exclude=PackageKit-gstreamer-plugin
 dnf5 -y install libva-intel-driver
 
-dnf5 -y install fastfetch
+dnf5 -y install fastfetch btop iperf3
 
 dnf5 -y remove firefox
 
