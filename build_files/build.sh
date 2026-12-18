@@ -4,8 +4,8 @@ set -ouex pipefail
 
 cp -avf "/ctx/system_files"/. /
 
-dnf5 -y install "https://mirrors.rpmfusion.org/free/fedora/rpmfusion-free-release-44.noarch.rpm" \
-    "https://mirrors.rpmfusion.org/nonfree/fedora/rpmfusion-nonfree-release-44.noarch.rpm"
+dnf5 -y install "https://mirrors.rpmfusion.org/free/fedora/rpmfusion-free-release-45.noarch.rpm" \
+    "https://mirrors.rpmfusion.org/nonfree/fedora/rpmfusion-nonfree-release-45.noarch.rpm"
 
 dnf5 -y swap ffmpeg-free ffmpeg --allowerasing
 dnf5 -y install @multimedia --setopt="install_weak_deps=False" --exclude=PackageKit-gstreamer-plugin

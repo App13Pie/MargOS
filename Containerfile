@@ -1,4 +1,4 @@
-FROM quay.io/fedora-ostree-desktops/kinoite:44 AS builder
+FROM quay.io/fedora-ostree-desktops/kinoite:45@sha256:7677b2167d9ae0fa55db626a36c65cf0ee30d6af5cc913837305d24a45f028a1 AS builder
 
 RUN KERNEL_VERSION="$(rpm -q --qf "%{VERSION}-%{RELEASE}.%{ARCH}\n" kernel-core | tail -n 1)" && \
     dnf5 -y install \
@@ -25,7 +25,7 @@ FROM scratch AS ctx
 COPY build_files /
 COPY system_files /system_files
 
-FROM quay.io/fedora-ostree-desktops/kinoite:44
+FROM quay.io/fedora-ostree-desktops/kinoite:45@sha256:7677b2167d9ae0fa55db626a36c65cf0ee30d6af5cc913837305d24a45f028a1
 
 RUN mkdir -p /usr/lib/modules-load.d /usr/lib/modprobe.d
 
